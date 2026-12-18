@@ -24,6 +24,14 @@ You can also type the topic first:
 prefrontal cortex EI1
 ```
 
+## Make it simpler or harder
+
+After an EI1 answer, type `SIMPLER` for easier words.
+
+Type `MORE COMPLEX` for more detail.
+
+The answer stays one short sentence. It just moves down or up.
+
 ## How to use it
 
 1. Type `EI1` and your topic, like `EI1 gravity`.
